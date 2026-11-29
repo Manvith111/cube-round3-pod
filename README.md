@@ -71,8 +71,8 @@ Two servers, each in its own terminal (Windows PowerShell). Full details, stoppi
 # 1. backend, from the repo root  ->  http://127.0.0.1:8200  (original test page)
 .venv\Scripts\python.exe -m ui.server
 
-# 2. web frontend  ->  http://127.0.0.1:3000  (landing page, /lab Test Pipeline, /pipeline Pipeline Trace)
-cd ui\experiments\shyam-web
+# 2. web frontend  ->  http://127.0.0.1:3000  (Vesper Glassmorphism UI: landing page, /pipeline Pipeline Trace & Factory Twin)
+cd web
 npm.cmd install        # first time only
 npm.cmd run dev
 ```

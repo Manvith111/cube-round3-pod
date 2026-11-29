@@ -20,9 +20,9 @@ The server listens on `127.0.0.1` only and has **no login**. Do not expose it. I
 
 Extra packages used by some agents (not in `requirements.txt`, install into the venv only): `openai`, `pydantic-settings`, `tenacity`, `python-dotenv` (Returns). Prep, Pack and Recovery no longer need `google-genai`.
 
-## Next.js frontend (experiment)
+## Next.js frontend (production)
 
-`ui/experiments/shyam-web/` is a Next.js front end (from the `shyam` branch) that runs the **same backend** instead of spawning Python itself.
+`web/` is the official Next.js front end with the Vesper glassmorphism design system, interactive physics pull cord (`pullcord`), dynamic fluid background shader, 3D factory twin, and automated optical vision camera scanner.
 
 ### Start both servers
 
@@ -34,7 +34,7 @@ cd C:\path\to\cube-round3-pod
 .venv\Scripts\python.exe -m ui.server
 
 # Terminal 2: frontend  ->  http://127.0.0.1:3000
-cd C:\path\to\cube-round3-pod\ui\experiments\shyam-web
+cd C:\path\to\cube-round3-pod\web
 npm.cmd install          # first time only
 npm.cmd run dev
 ```
@@ -43,9 +43,8 @@ If PowerShell says "running scripts is disabled", keep using `npm.cmd` (as above
 
 | URL | What it is |
 |---|---|
-| http://127.0.0.1:3000/ | Landing page |
-| http://127.0.0.1:3000/lab | Test Pipeline: pick a track and unit, add images, run, see results (the Pod Test Lab in the new design) |
-| http://127.0.0.1:3000/pipeline | Pipeline Trace: run a unit and follow the stages |
+| http://127.0.0.1:3000/ | Landing page (minimalist monochrome Vesper design) |
+| http://127.0.0.1:3000/pipeline | Pipeline Studio: 3D factory twin, camera barcode capture, and live stage trace |
 | http://127.0.0.1:8200/ | The original test page, served by the backend |
 
 Set `$env:LOG_LEVEL = "INFO"` before starting the backend to see the per-call log lines (cache hit/miss and token usage). `POD_BACKEND_URL` tells the frontend where the backend is (default `http://127.0.0.1:8200`).

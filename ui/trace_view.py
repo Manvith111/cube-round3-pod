@@ -1,4 +1,4 @@
-"""Shapes the backend's answers the way the Next.js pipeline page (ui/experiments/shyam-web) reads them.
+"""Shapes the backend's answers the way the Next.js pipeline page (web/app/pipeline) reads them.
 
 Nothing here judges anything or calls an agent. It only re-arranges what the orchestrator already stored:
   * trace(run)  -> {run_id, case, workflow, evidence, raw_inputs}   (the workflow state and its evidence records, as is)
